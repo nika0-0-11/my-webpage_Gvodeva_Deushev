@@ -10,7 +10,7 @@ body {
 }
 
 header {
-    background: #2a6df4;
+    background: plum;
     color: white;
     padding: 15px;
 }
@@ -34,7 +34,7 @@ section {
 }
 
 h2 {
-    color: #2a6df4;
+    color: rgb(179, 132, 179);
     margin-bottom: 10px;
 }
 
